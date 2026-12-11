@@ -1,0 +1,16 @@
+Packaging ID,Product Name,Packaging Category,Material Type,Material Grade,Weight (g),Length (mm),Width (mm),Height (mm),Recycled Content (%),Supplier Name,Recyclability Information,End-of-Life Information
+PKG-1001,Organic Cold-Pressed Juice 330ml,Primary,PET,Food Grade Clear rPET,28.5,62,62,185,100,Amcor Flexibles,Widely Recyclable,Deposit return scheme or kerbside plastic bin
+PKG-1002,Almond Butter Jar 250g,Primary,Glass,Flint Glass Type III,165.0,75,75,95,35,Owens-Illinois,100% Recyclable,Rinse and place in glass container recycling
+PKG-1003,Cereal Box Inner Liner 500g,Primary,HDPE,Blow Molding HDPE Film,12.0,180,60,260,0,Berry Global,Recycle with store drop-off,Supermarket flexible plastic collection point
+PKG-1004,Breakfast Granola Outer Folding Carton,Secondary,Corrugated Board,Kraft Folding Boxboard (FBB),45.0,190,65,270,85,Smurfit Kappa,Widely Recyclable,Dry paper and cardboard kerbside bin
+PKG-1005,Sparkling Spring Water 500ml Can,Primary,Aluminum,Alloy 3104 / 5182,14.8,66,66,168,73,Ball Corporation,Infinitely Recyclable,Kerbside aluminum & can recycling
+PKG-1006,Moisturizing Cream Jar 50ml,Primary,PP,Injection Molded Polypropylene,32.0,58,58,48,,AptarGroup,Check Local Recycling,Separate lid before recycling
+PKG-1007,Shipping Shipper Box 12-Pack,Tertiary,Corrugated Board,Double Wall BC-Flute 275#,320.0,380,260,290,95,Mondi Group,Widely Recyclable,Flatten and place in cardboard recycling
+PKG-1008,Premium Olive Oil 750ml Dark Bottle,Primary,Glass,Antique Green Glass,410.0,78,78,295,45,Verallia,100% Recyclable,Kerbside green glass collection
+PKG-1009,Fresh Salad Tray 250g,Primary,rPET,Thermoforming APET / PE,18.2,190,140,45,80,,Widely Recyclable,Remove film seal before recycling
+PKG-1010,Artisan Coffee Beans Valve Bag 1kg,Primary,Multi-Material,Kraft Paper / PE Barrier,22.0,135,85,340,0,Coveris,Not Currently Recycled,General domestic waste stream
+PKG-1011,Eco Dishwasher Pods Pouch 40ct,Primary,Monopolymer PE,MDO-PE Low Temperature Film,16.5,220,90,240,0,Constantia Flexibles,Recycle with store drop-off,Store drop-off collection
+PKG-1012,Corrugated Pallet Layer Pad,Tertiary,Corrugated Board,,180.0,1200,800,4,100,Smurfit Kappa,Widely Recyclable,Commercial paper baler
+PKG-1013,Luxury Fragrance Outer Box,Secondary,Paperboard,Solid Bleached Sulfate (SBS),65.0,85,85,140,0,,Specialist Recycling,Remove metallic hot-foil before recycling
+PKG-1014,Ready Meal Black CPET Tray,Primary,CPET,Dual-Ovenable CPET,26.0,215,160,40,0,Faerch A/S,Limited Recycling,Check local authority infrared sorting capabilities
+PKG-1015,Transport Stretch Wrap Pallet Film,Tertiary,LLDPE,Cast Stretch Film 23 Micron,450.0,,,,0,Sealed Air,Recycle with store drop-off,Commercial PE film recycling

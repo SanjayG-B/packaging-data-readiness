@@ -1,0 +1,21 @@
+{
+  "name": "packaging-data-and-digital-readiness",
+  "version": "1.0.0",
+  "description": "Packaging Data & Digital Readiness Governance Platform",
+  "scripts": {
+    "start": "streamlit run app.py",
+    "dev": "streamlit run app.py",
+    "frontend": "cd frontend && streamlit run app.py",
+    "test": "python -m unittest discover tests"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": [
+    "packaging",
+    "digital-readiness",
+    "streamlit",
+    "dashboard"
+  ],
+  "author": "",
+  "license": "ISC"
+}
