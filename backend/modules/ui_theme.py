@@ -1393,10 +1393,6 @@ def render_sidebar_header():
                     </div>
                 </div>
             </div>
-            <div style="margin-top: 14px; display: flex; align-items: center; gap: 8px;">
-                <span style="height: 10px; width: 10px; background-color: #16a34a; border: 2px solid #14532d; border-radius: 50%; display: inline-block;"></span>
-                <span style="font-size: 0.78rem; color: #e2e8f0; font-weight: 600;">System Online • SQLite v3</span>
-            </div>
         </div>
         """,
         unsafe_allow_html=True
